@@ -1,9 +1,9 @@
 # syntax=docker/dockerfile:1
-FROM alpine:3.24 AS fetcher
+FROM alpine:3.25 AS fetcher
 
 ADD --unpack=true --chown=82:82 https://github.com/kanboard/kanboard/archive/refs/tags/v1.2.53.tar.gz /var/www/html/kanboard/
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN <<EOF
 apk add --no-cache \
